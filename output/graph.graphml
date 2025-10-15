@@ -1,0 +1,31 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d0" for="edge" attr.name="weight" attr.type="double" />
+  <graph edgedefault="undirected">
+    <node id="JOHN DOE" />
+    <node id="ACME CORP" />
+    <node id="MARY SMITH" />
+    <node id="QUANTUM LEAP" />
+    <node id="SILICON VALLEY" />
+    <edge source="JOHN DOE" target="ACME CORP">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="JOHN DOE" target="MARY SMITH">
+      <data key="d0">7.0</data>
+    </edge>
+    <edge source="JOHN DOE" target="QUANTUM LEAP">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="ACME CORP" target="SILICON VALLEY">
+      <data key="d0">9.0</data>
+    </edge>
+    <edge source="ACME CORP" target="QUANTUM LEAP">
+      <data key="d0">8.0</data>
+    </edge>
+    <edge source="ACME CORP" target="MARY SMITH">
+      <data key="d0">16.0</data>
+    </edge>
+    <edge source="MARY SMITH" target="QUANTUM LEAP">
+      <data key="d0">16.0</data>
+    </edge>
+  </graph>
+</graphml>
